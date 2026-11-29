@@ -1,3 +1,15 @@
+import portfolioStreamOverlayPackImg from '../assets/images/portfolio_stream_overlay_pack_1794057298862.jpg';
+import roboticCyberSentinelImg from '../assets/images/robotic_cyber_sentinel_1795951779270.jpg';
+import roboticHeavyTitanImg from '../assets/images/robotic_heavy_titan_1795951779796.jpg';
+import roboticSamuraiRoninImg from '../assets/images/robotic_samurai_ronin_1795951780903.jpg';
+import roboticScoutDroneImg from '../assets/images/robotic_scout_drone_1795951780066.jpg';
+import portfolioCharacterVectorArtImg from '../assets/images/portfolio_character_vector_art_1794057299362.jpg';
+import serviceSocialMediaGraphicsImg from '../assets/images/service_social_media_graphics_1794063556332.jpg';
+import portfolioMinimalistBrandingImg from '../assets/images/portfolio_minimalist_branding_1794057300041.jpg';
+import serviceCustomBannersThumbnailsImg from '../assets/images/service_custom_banners_thumbnails_1794063557293.jpg';
+import serviceVectorArtContourImg from '../assets/images/service_vector_art_contour_1794063557419.jpg';
+import serviceTwitchEmotesBadgesImg from '../assets/images/service_twitch_emotes_badges_1794063556895.jpg';
+
 export interface Project {
   id: string;
   title: string;
@@ -358,7 +370,7 @@ export const PROJECTS: Project[] = [
     role: "Stream UI & Vector Designer",
     software: ["Adobe Illustrator", "Adobe Photoshop"],
     year: "2026",
-    image: "/src/assets/images/portfolio_stream_overlay_pack_1794057298862.jpg",
+    image: portfolioStreamOverlayPackImg,
     tagline: "Modular dark-glow streaming overlay package with transparent chat and alert modules.",
     description: "A complete live-streaming interface created for high-tier sci-fi and simulator streamers. Engineered to provide clear status feedback without stealing focus from gameplay.",
     challenge: "Stream overlays often clutter broadcast screens and obstruct critical game HUD elements, resulting in viewer fatigue.",
@@ -650,7 +662,7 @@ export const PROJECTS: Project[] = [
     role: "Mecha & Vector Character Artist",
     software: ["Adobe Illustrator", "Adobe Photoshop"],
     year: "2026",
-    image: "/src/assets/images/robotic_cyber_sentinel_1795951779270.jpg",
+    image: roboticCyberSentinelImg,
     tagline: "Obsidian cyber-sentinel android equipped with glowing cyan optics, carbon-fiber joints, and plasma katana.",
     description: "Full-body 2D robotic character illustration depicting an agile obsidian cyber-sentinel inside a futuristic neural engineering lab, accented with glowing neon cyan visor geometry and electrified blade energy.",
     challenge: "Defining complex articulated servo joints and dark-on-dark obsidian armor plating while preserving high-contrast readability against a moody sci-fi backdrop.",
@@ -677,7 +689,7 @@ export const PROJECTS: Project[] = [
     role: "Concept & Mech Character Illustrator",
     software: ["Adobe Illustrator", "Adobe Photoshop"],
     year: "2026",
-    image: "/src/assets/images/robotic_heavy_titan_1795951779796.jpg",
+    image: roboticHeavyTitanImg,
     tagline: "Heavy gunmetal assault mech featuring amber reactor core vents, hydraulic shoulders, and riot shield.",
     description: "Industrial-grade 2D mechanical character art showcasing a massive Bay-04 combat mech with weathered gunmetal armor plating, glowing amber chest vents, and a reinforced forearm ballistic shield.",
     challenge: "Conveying heavy mechanical mass, battle-worn surface texture, and articulated hydraulic pistons without losing crisp vector silhouette clarity.",
@@ -704,7 +716,7 @@ export const PROJECTS: Project[] = [
     role: "2D Robotic Character Designer",
     software: ["Adobe Illustrator", "Adobe Photoshop"],
     year: "2026",
-    image: "/src/assets/images/robotic_samurai_ronin_1795951780903.jpg",
+    image: roboticSamuraiRoninImg,
     tagline: "Futuristic robotic samurai wearing an angular kabuto visor, lacquered ivory-crimson armor, and dual plasma blades.",
     description: "Stylized 2D robotic ronin character artwork fusing traditional samurai armor silhouettes with neon cyberpunk engineering—complete with an illuminated crimson optic slit and contrasting cyan-and-red energy katanas.",
     challenge: "Harmonizing layered lamellar armor plates and glowing dual sword energy against rain-slicked neon signage without visual noise.",
@@ -731,7 +743,7 @@ export const PROJECTS: Project[] = [
     role: "Vector & Sci-Fi Character Artist",
     software: ["Adobe Illustrator", "Adobe Photoshop"],
     year: "2026",
-    image: "/src/assets/images/robotic_scout_drone_1795951780066.jpg",
+    image: roboticScoutDroneImg,
     tagline: "Titanium-white and cobalt reconnaissance android paired with an autonomous holographic companion drone.",
     description: "Clean-lined sci-fi robotic character illustration portraying an agile orbital reconnaissance unit in titanium-white and cobalt plating accompanied by a hovering tri-wing scout drone inside a starship corridor.",
     challenge: "Designing sleek, aerodynamic robotics with believable articulation and subtle reflective sheen while maintaining clean 2D vector styling.",
@@ -971,7 +983,7 @@ export const SERVICES: ServiceItem[] = [
     category: "Illustration & Concept",
     software: ["Adobe Illustrator", "Photoshop"],
     turnaround: "3 - 5 Days",
-    image: "/src/assets/images/portfolio_character_vector_art_1794057299362.jpg",
+    image: portfolioCharacterVectorArtImg,
     tagline: "High-resolution stylized vector characters and original digital artwork.",
     description: "Creating custom character arts and illustrations with expressive anatomy, multi-layered cel shading, clean line work, and cinematic lighting designed for digital releases and gaming avatars.",
     deliverables: [
@@ -1003,7 +1015,7 @@ export const SERVICES: ServiceItem[] = [
     category: "UI & Streaming",
     software: ["Adobe Illustrator", "Photoshop"],
     turnaround: "3 - 5 Days",
-    image: "/src/assets/images/portfolio_stream_overlay_pack_1794057298862.jpg",
+    image: portfolioStreamOverlayPackImg,
     tagline: "Modular dark-glow streaming suites for Twitch, YouTube & Kick.",
     description: "Delivering complete broadcast identity packages including responsive webcam borders, chat HUD display frames, donor/subscriber alerts, and animated intermission screens.",
     deliverables: [
@@ -1019,7 +1031,7 @@ export const SERVICES: ServiceItem[] = [
     category: "Marketing & Social",
     software: ["Adobe Photoshop", "Illustrator"],
     turnaround: "1 - 2 Days",
-    image: "/src/assets/images/service_social_media_graphics_1794063556332.jpg",
+    image: serviceSocialMediaGraphicsImg,
     tagline: "Conversion-driven carousels, promotional ads, and social campaigns.",
     description: "Designing promotional, marketing, and branding graphics for brands and creators that maintain strict visual consistency and maximize user retention on Instagram, X, and LinkedIn.",
     deliverables: [
@@ -1035,7 +1047,7 @@ export const SERVICES: ServiceItem[] = [
     category: "Brand Systems",
     software: ["Adobe Illustrator", "Photoshop"],
     turnaround: "4 - 7 Days",
-    image: "/src/assets/images/portfolio_minimalist_branding_1794057300041.jpg",
+    image: portfolioMinimalistBrandingImg,
     tagline: "Timeless corporate logomarks, typography systems, and guidelines.",
     description: "Delivering cohesive branding solutions that communicate quality and prestige through generous whitespace, bespoke typography scales, and mathematical golden ratio alignment.",
     deliverables: [
@@ -1051,7 +1063,7 @@ export const SERVICES: ServiceItem[] = [
     category: "Display & YouTube",
     software: ["Adobe Photoshop", "Illustrator"],
     turnaround: "1 - 2 Days",
-    image: "/src/assets/images/service_custom_banners_thumbnails_1794063557293.jpg",
+    image: serviceCustomBannersThumbnailsImg,
     tagline: "High-CTR YouTube video thumbnails and header banner suites.",
     description: "Creating custom banners and custom profile pictures that demand attention in search feeds, featuring dynamic typography, vibrant electric lighting, and high visual contrast.",
     deliverables: [
@@ -1067,7 +1079,7 @@ export const SERVICES: ServiceItem[] = [
     category: "Vector Precision",
     software: ["Adobe Illustrator"],
     turnaround: "2 - 4 Days",
-    image: "/src/assets/images/service_vector_art_contour_1794063557419.jpg",
+    image: serviceVectorArtContourImg,
     tagline: "Static vector illustrations, blueprint schemes, and precision line art.",
     description: "Specialized in clean static vector artwork, isometric technical blueprints, and contour illustration with minimal anchor points for infinite lossless resolution.",
     deliverables: [
@@ -1083,7 +1095,7 @@ export const SERVICES: ServiceItem[] = [
     category: "Micro Vectors",
     software: ["Adobe Illustrator"],
     turnaround: "1 - 3 Days",
-    image: "/src/assets/images/service_twitch_emotes_badges_1794063556895.jpg",
+    image: serviceTwitchEmotesBadgesImg,
     tagline: "Pixel-crisp custom emotes and subscriber loyalty tiers.",
     description: "Crafting expressive custom emotes and tier progression subscriber badges designed for instant clarity and emotional expression at 28px, 56px, and 112px sizes.",
     deliverables: [
