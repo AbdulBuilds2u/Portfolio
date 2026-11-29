@@ -1,0 +1,548 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-display: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+    --font-script: 'Caveat', 'Alex Brush', cursive;
+  }
+
+  body {
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Ambient Cyan Smoky Background */
+.bg-cyan-smoke {
+  background-color: #050b14;
+  background-image:
+    radial-gradient(circle at 10% 20%, rgba(0, 229, 255, 0.12) 0%, transparent 40%),
+    radial-gradient(circle at 90% 15%, rgba(0, 180, 216, 0.15) 0%, transparent 45%),
+    radial-gradient(circle at 50% 80%, rgba(14, 165, 233, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 85% 85%, rgba(0, 229, 255, 0.08) 0%, transparent 35%);
+  background-attachment: fixed;
+}
+
+.light .bg-cyan-smoke {
+  background-color: #f0fdfa;
+  background-image:
+    radial-gradient(circle at 10% 20%, rgba(14, 165, 233, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(6, 182, 212, 0.08) 0%, transparent 50%);
+}
+
+/* Neon Cyan Glow Effects */
+.glow-cyan-card {
+  box-shadow: 0 0 35px -5px rgba(0, 229, 255, 0.2);
+}
+
+.glow-cyan-blob {
+  box-shadow: 0 0 50px 10px rgba(0, 229, 255, 0.35);
+}
+
+.glow-cyan-text {
+  text-shadow: 0 0 20px rgba(0, 229, 255, 0.5);
+}
+
+/* Organic Blob Radius matching reference */
+.blob-shape {
+  border-radius: 42% 58% 70% 30% / 45% 45% 55% 55%;
+}
+
+.blob-outline {
+  border-radius: 46% 54% 64% 36% / 40% 50% 50% 60%;
+}
+
+/* Classic Hero Entrance Choreography */
+@keyframes heroPfpReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(22px) scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes heroOutlineReveal {
+  0% {
+    opacity: 0;
+    transform: scale(0.9) rotate(0deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(6deg);
+  }
+}
+
+@keyframes heroFadeRise {
+  0% {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroItemPop {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-hero-pfp {
+  animation: heroPfpReveal 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-hero-outline {
+  animation: heroOutlineReveal 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-hero-rise {
+  animation: heroFadeRise 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-hero-pop {
+  animation: heroItemPop 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes characterReturnSlide {
+  0% {
+    opacity: 0;
+    transform: translateX(-20px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+.animate-character-return {
+  animation: characterReturnSlide 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes characterTitleReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.96);
+    filter: blur(4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+@keyframes characterTitleBar {
+  0% {
+    opacity: 0;
+    transform: scaleX(0.15);
+  }
+  100% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+.animate-character-title {
+  animation: characterTitleReveal 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-character-bar {
+  animation: characterTitleBar 0.6s 0.08s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Reaction-specific emote expression animations */
+@keyframes emoteHappy {
+  0%, 100% {
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-4%) scale(1.05) rotate(-2.5deg);
+  }
+  50% {
+    transform: translateY(0) scale(1.02) rotate(0deg);
+  }
+  75% {
+    transform: translateY(-3.5%) scale(1.05) rotate(2.5deg);
+  }
+}
+
+@keyframes emoteTired {
+  0%, 100% {
+    transform: translateY(0) scaleY(1) rotate(0deg);
+  }
+  50% {
+    transform: translateY(3.5%) scaleY(0.96) rotate(-2deg);
+  }
+}
+
+@keyframes emoteConfused {
+  0%, 100% {
+    transform: rotate(0deg) translateY(0);
+  }
+  25% {
+    transform: rotate(-5deg) translateY(-1.5%);
+  }
+  65% {
+    transform: rotate(4.5deg) translateY(-1%);
+  }
+}
+
+@keyframes emoteExcited {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  20% {
+    transform: translateY(-5.5%) scale(1.07);
+  }
+  40% {
+    transform: translateY(-1%) scale(1.01);
+  }
+  60% {
+    transform: translateY(-4.5%) scale(1.06);
+  }
+  80% {
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes emoteShocked {
+  0%, 100% {
+    transform: scale(1) translate(0, 0);
+  }
+  15% {
+    transform: scale(1.08) translateY(-2.5%);
+  }
+  25% {
+    transform: scale(1.06) translate(-1.5%, -1.5%);
+  }
+  35% {
+    transform: scale(1.07) translate(1.5%, -2%);
+  }
+  45% {
+    transform: scale(1.05) translate(-1%, -1%);
+  }
+  60% {
+    transform: scale(1.03) translate(0, 0);
+  }
+}
+
+@keyframes emoteLoving {
+  0%, 100% {
+    transform: scale(1) translateY(0) rotate(0deg);
+    filter: drop-shadow(0 0 0 rgba(244, 114, 182, 0));
+  }
+  35% {
+    transform: scale(1.06) translateY(-2.5%) rotate(-1.5deg);
+    filter: drop-shadow(0 0 8px rgba(244, 114, 182, 0.35));
+  }
+  70% {
+    transform: scale(1.04) translateY(-1.5%) rotate(1.5deg);
+    filter: drop-shadow(0 0 6px rgba(244, 114, 182, 0.25));
+  }
+}
+
+@keyframes emoteCrying {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  20% {
+    transform: translate(-1.2%, 2.5%) scaleY(0.98);
+  }
+  40% {
+    transform: translate(1.2%, 3.5%) scaleY(0.97);
+  }
+  60% {
+    transform: translate(-1%, 2%) scaleY(0.98);
+  }
+  80% {
+    transform: translate(1%, 3%) scaleY(0.97);
+  }
+}
+
+@keyframes emoteSad {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(4%) scale(0.97);
+  }
+}
+
+@keyframes emoteAngry {
+  0%, 100% {
+    transform: translate(0, 0) scale(1.02);
+  }
+  15% {
+    transform: translate(-1.8%, -1.2%) scale(1.06) rotate(-1.5deg);
+  }
+  30% {
+    transform: translate(1.8%, 1%) scale(1.06) rotate(1.5deg);
+  }
+  45% {
+    transform: translate(-1.6%, 1%) scale(1.05) rotate(-1deg);
+  }
+  60% {
+    transform: translate(1.6%, -1.2%) scale(1.06) rotate(1deg);
+  }
+  75% {
+    transform: translate(-1%, 0.5%) scale(1.04);
+  }
+}
+
+@keyframes emoteLurking {
+  0%, 100% {
+    transform: translateX(0) translateY(0) scale(1);
+  }
+  25% {
+    transform: translateX(-2.5%) translateY(1%) scale(1.02);
+  }
+  75% {
+    transform: translateX(2.5%) translateY(1%) scale(1.02);
+  }
+}
+
+@keyframes emoteHype {
+  0%, 100% {
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
+  20% {
+    transform: translateY(-5.5%) scale(1.07) rotate(-2deg);
+  }
+  45% {
+    transform: translateY(-1.5%) scale(1.02) rotate(0deg);
+  }
+  65% {
+    transform: translateY(-5%) scale(1.07) rotate(2deg);
+  }
+}
+
+.animate-emote-happy {
+  animation: emoteHappy 1.55s ease-in-out infinite;
+}
+.animate-emote-tired {
+  animation: emoteTired 2.8s ease-in-out infinite;
+}
+.animate-emote-confused {
+  animation: emoteConfused 2.2s ease-in-out infinite;
+}
+.animate-emote-excited {
+  animation: emoteExcited 1.25s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+.animate-emote-shocked {
+  animation: emoteShocked 1.7s ease-out infinite;
+}
+.animate-emote-loving {
+  animation: emoteLoving 2.1s ease-in-out infinite;
+}
+.animate-emote-crying {
+  animation: emoteCrying 1.1s ease-in-out infinite;
+}
+.animate-emote-sad {
+  animation: emoteSad 2.6s ease-in-out infinite;
+}
+.animate-emote-angry {
+  animation: emoteAngry 0.85s linear infinite;
+}
+.animate-emote-lurking {
+  animation: emoteLurking 2.4s ease-in-out infinite;
+}
+.animate-emote-hype {
+  animation: emoteHype 1.2s ease-in-out infinite;
+}
+
+/* Electric & Lightning Energy Animations for Creative Suite Icons */
+@keyframes electricFloatLeft {
+  0%, 100% {
+    transform: translateY(0px) rotate(-1.5deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(1.5deg);
+  }
+}
+
+@keyframes electricFloatRight {
+  0%, 100% {
+    transform: translateY(0px) rotate(1.5deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(-1.5deg);
+  }
+}
+
+@keyframes electricRingSpin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes electricRingReverse {
+  0% {
+    transform: rotate(360deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes lightningCrackA {
+  0%, 100% {
+    opacity: 0.25;
+    stroke-dashoffset: 60;
+    transform: scale(0.98);
+  }
+  12% {
+    opacity: 1;
+    stroke-dashoffset: 0;
+    transform: scale(1.03);
+  }
+  20% {
+    opacity: 0.35;
+  }
+  28% {
+    opacity: 0.95;
+    stroke-dashoffset: -12;
+  }
+  45% {
+    opacity: 0.2;
+  }
+  72% {
+    opacity: 0.85;
+    stroke-dashoffset: -36;
+  }
+  82% {
+    opacity: 0.25;
+  }
+}
+
+@keyframes lightningCrackB {
+  0%, 100% {
+    opacity: 0.2;
+    stroke-dashoffset: 48;
+  }
+  18% {
+    opacity: 0.35;
+  }
+  34% {
+    opacity: 1;
+    stroke-dashoffset: 0;
+  }
+  44% {
+    opacity: 0.25;
+  }
+  54% {
+    opacity: 0.95;
+    stroke-dashoffset: -18;
+  }
+  75% {
+    opacity: 0.15;
+  }
+}
+
+@keyframes electricPulseGlow {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.94);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.08);
+  }
+}
+
+.animate-electric-float-left {
+  animation: electricFloatLeft 3.4s ease-in-out infinite;
+}
+
+.animate-electric-float-right {
+  animation: electricFloatRight 3.4s 0.45s ease-in-out infinite;
+}
+
+.animate-electric-ring-spin {
+  animation: electricRingSpin 9s linear infinite;
+}
+
+.animate-electric-ring-reverse {
+  animation: electricRingReverse 7s linear infinite;
+}
+
+.animate-lightning-a {
+  stroke-dasharray: 28 14;
+  animation: lightningCrackA 1.65s linear infinite;
+}
+
+.animate-lightning-b {
+  stroke-dasharray: 22 16;
+  animation: lightningCrackB 1.35s 0.3s linear infinite;
+}
+
+.animate-electric-glow {
+  animation: electricPulseGlow 2.2s ease-in-out infinite;
+}
+
+@keyframes testimonialFadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-testimonial-fade {
+  animation: testimonialFadeIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-pfp,
+  .animate-hero-outline,
+  .animate-hero-rise,
+  .animate-hero-pop,
+  .animate-character-return,
+  .animate-character-title,
+  .animate-character-bar,
+  .animate-emote-happy,
+  .animate-emote-tired,
+  .animate-emote-confused,
+  .animate-emote-excited,
+  .animate-emote-shocked,
+  .animate-emote-loving,
+  .animate-emote-crying,
+  .animate-emote-sad,
+  .animate-emote-angry,
+  .animate-emote-lurking,
+  .animate-emote-hype,
+  .animate-electric-float-left,
+  .animate-electric-float-right,
+  .animate-electric-ring-spin,
+  .animate-electric-ring-reverse,
+  .animate-lightning-a,
+  .animate-lightning-b,
+  .animate-electric-glow,
+  .animate-testimonial-fade {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+  }
+}
